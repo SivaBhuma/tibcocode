@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BWSharedResource xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <name>FixedFormat</name>
+    <resourceType>ae.shared.ParseSharedResource</resourceType>
+    <config xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+        <FormatType>Fixed format</FormatType>
+        <ColumnSeparator>,</ColumnSeparator>
+        <ColSeparatorRule>Treat all characters as entered as a single column separator string</ColSeparatorRule>
+        <LineSeparator>
+</LineSeparator>
+        <FillCharacter>Space</FillCharacter>
+        <LineLength>39</LineLength>
+        <OffsetString>consumersourcename-(0,22)
+originalfilename(22,31)
+StateCode(31,33)
+Status(33,38)</OffsetString>
+        <DataFormat>
+            <xsd:element name="FileRecords">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="consumersourcename-" type="xsd:string" minOccurs="0"/>
+                        <xsd:element name="originalfilename" type="xsd:string" minOccurs="0"/>
+                        <xsd:element name="StateCode" type="xsd:string" minOccurs="0"/>
+                        <xsd:element name="Status" type="xsd:string" minOccurs="0"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+        </DataFormat>
+    </config>
+</BWSharedResource>
